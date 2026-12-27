@@ -10,9 +10,9 @@ Made by artist [Ping-Sheng Wu](https://pingshengwu.com).
 
 **0.23 beta.** Matches with two and with three physical FM-1s have been played.
 
-- [Watch two units play each other in the browser](https://pingshengwu.com/synwav/)
-- [Manual](https://pingshengwu.com/synwav/manual.html)
-- [Install](https://pingshengwu.com/synwav/install.html) (over USB, in Chrome or Edge on a computer or MIDIWeb Browser on an iPhone). Back up your FM-1 first.
+- [Watch two units play each other in the browser](https://edu.pingshengwu.com/synwav/)
+- [Manual](https://edu.pingshengwu.com/synwav/manual.html)
+- [Install](https://edu.pingshengwu.com/synwav/install.html) (over USB, in Chrome or Edge on a computer or MIDIWeb Browser on an iPhone). Back up your FM-1 first.
 
 ## Playing
 

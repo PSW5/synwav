@@ -10,7 +10,7 @@ authors:
 version: "0.23"
 license: "GPL-3.0-only"
 repository-code: "https://github.com/PSW5/synwav"
-url: "https://pingshengwu.com/synwav/"
+url: "https://edu.pingshengwu.com/synwav/"
 keywords:
   - "networked musical instruments"
   - "embedded audio"

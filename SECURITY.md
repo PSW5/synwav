@@ -2,7 +2,7 @@
 
 ## Where to get packages
 
-Only install packages from https://pingshengwu.com/synwav/ or from this repository's releases. Each release lists the SHA-256 of its `.fwsc` file. If you got a package elsewhere, compare it first:
+Only install packages from https://edu.pingshengwu.com/synwav/ or from this repository's releases. Each release lists the SHA-256 of its `.fwsc` file. If you got a package elsewhere, compare it first:
 
 ```sh
 shasum -a 256 synwav-0.23.fwsc

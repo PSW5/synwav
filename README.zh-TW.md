@@ -10,9 +10,9 @@ SYNWAV 是 M-VAVE FM-1 的對戰韌體。兩台或三台 FM-1 透過內建的 Wi
 
 **0.23 beta。** 兩台和三台對戰都已經用實機確認過。
 
-- [在瀏覽器裡看兩台對打](https://pingshengwu.com/synwav/)
-- [手冊](https://pingshengwu.com/synwav/manual.html)
-- [安裝](https://pingshengwu.com/synwav/install.html)（透過 USB 安裝，電腦用 Chrome 或 Edge，iPhone 用 MIDIWeb Browser）。請先備份 FM-1。
+- [在瀏覽器裡看兩台對打](https://edu.pingshengwu.com/synwav/)
+- [手冊](https://edu.pingshengwu.com/synwav/manual.html)
+- [安裝](https://edu.pingshengwu.com/synwav/install.html)（透過 USB 安裝，電腦用 Chrome 或 Edge，iPhone 用 MIDIWeb Browser）。請先備份 FM-1。
 
 ## 玩法
 
