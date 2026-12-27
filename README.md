@@ -10,9 +10,12 @@ Made by artist [Ping-Sheng Wu](https://pingshengwu.com).
 
 **0.23 beta.** Matches with two and with three physical FM-1s have been played.
 
+- [Watch the film on Instagram](https://www.instagram.com/reel/DhdaVlkq80R/) (21 seconds, with sound)
 - [Watch two units play each other in the browser](https://edu.pingshengwu.com/synwav/)
 - [Manual](https://edu.pingshengwu.com/synwav/manual.html)
 - [Install](https://edu.pingshengwu.com/synwav/install.html) (over USB, in Chrome or Edge on a computer or MIDIWeb Browser on an iPhone). Back up your FM-1 first.
+
+<a href="https://www.instagram.com/reel/DhdaVlkq80R/"><img src="docs/film.jpg" width="270" alt="The SYNWAV film on Instagram"></a>
 
 ## Playing
 
