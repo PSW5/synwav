@@ -42,7 +42,7 @@ An FM-1 running SYNWAV can install the same version on another FM-1 without a co
 
 ## Building
 
-On a Mac:
+On a Mac, with Python 3.11 or later:
 
 ```sh
 bash build.sh 0.23     # dist/synwav-0.23.fwsc

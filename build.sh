@@ -1,7 +1,7 @@
 #!/bin/bash
 # SPDX-License-Identifier: GPL-3.0-only
 # Builds the FM-1 package (.fwsc) on a Mac. Downloads and compiles only; it never touches an FM-1.
-# Needs git, python3 and curl. Usage: bash build.sh [release version, e.g. 0.8]
+# Needs git, Python 3.11 or later and curl. Usage: bash build.sh [release version, e.g. 0.8]
 set -eu
 HERE="$(cd "$(dirname "$0")" && pwd)"
 W="${SYNWAV_WORK:-$HOME/synwav-build}"
@@ -14,6 +14,8 @@ case "$(uname -s)-$(uname -m)" in
 esac
 T="pi32v2-llvm-$V-$A"
 for t in git python3 curl; do command -v $t >/dev/null || { echo "Missing: $t"; exit 1; }; done
+P3=""; for p in python3 python3.14 python3.13 python3.12 python3.11; do command -v $p >/dev/null && $p -c 'import sys; sys.exit(sys.version_info < (3, 11))' && { P3=$p; break; }; done
+[ -n "$P3" ] || { echo "Python 3.11 or later is needed. This one is $(python3 --version)."; exit 1; }
 [ -d "$W/.git" ] || git clone https://github.com/charlesvestal/fm1-base "$W"
 cd "$W"
 git checkout -q -f $BASE
@@ -33,7 +35,7 @@ fi
 # fm1-base names only Apple silicon here; this download does not depend on the processor and is still checked by SHA-256
 sed -i.bak 's/Darwin-arm64) PLATFORM/Darwin-*) PLATFORM/' tools/setup_toolchain.sh
 sh tools/setup_toolchain.sh --only ac79-sdk
-[ -x .venv-synwav/bin/python ] || python3 -m venv .venv-synwav
+[ -x .venv-synwav/bin/python ] || "$P3" -m venv .venv-synwav
 .venv-synwav/bin/python -m pip -q install "pillow==12.2.0"
 rm -rf synwav && cp -R "$HERE/app" synwav && mkdir -p synwav/docs && cp "$HERE/docs/card.png" synwav/docs/
 export FM1B_TOOLCHAIN=open FM1B_OPEN_TC="$W/.tc/$T/bin"
