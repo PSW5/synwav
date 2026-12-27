@@ -1,0 +1,7 @@
+dist/
+*.raw
+*.fwsc
+.DS_Store
+app/give_pack.h
+app/air_pack.h
+*.pem

@@ -1,0 +1,10 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// node tests/give_screens.js web/engine.js dist/app.wasm <dir>: every screen of app/give.c as RGB565, 240 x 240 (NN_name.raw), and the way in and out by hand
+const {Fm1Air,FM1_B:b}=require(require('path').resolve(process.argv[2])),fs=require('fs'),dir=process.argv[4];
+const S=[['menu',1,0,0,7],['menu_give',1,0,1,7],['menu_take',1,0,2,7],['check',2,40,0,7],['look',3,0,0,7],['again',3,0,0,8],['notone',3,0,0,9],['ask',4,0,0,7],['stock',5,0,0,0],['older',5,0,0,1],['same',5,0,0,9],['waiting',5,0,0,2],['long',5,0,0,3],['short',5,0,0,4],['one',6,8,0,1],['wait',7,10,0,1],['two',8,55,0,2],['back',9,100,0,2],['done',10,100,0,1],['airdone',10,100,0,5],['read',12,40,0,7],['offer',14,0,0,7],['airask',15,0,0,5],['airasksame',15,0,0,9],['send',16,40,0,5],['airlook',17,0,0,7],['airok',18,0,0,5],['airsame',18,0,0,9],['room',19,0,0,5],['airwait',20,0,0,5],['take',21,60,0,5],['check',22,100,0,5],['put',23,100,0,5],...[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15].map(e=>['err'+e,11,0,e,1])];
+(async()=>{const a=new Fm1Air();await a.load(fs.readFileSync(process.argv[3]),1,()=>a.now+5,'synwav');const u=a.u[0],L=new Float32Array(128),R=new Float32Array(128),run=ms=>{const t=a.now+ms;while(a.now<t)a.render(L,R,128)};
+const shot=n=>fs.writeFileSync(`${dir}/${n}.raw`,Buffer.from(new Uint8Array(u.ex.memory.buffer,u.ex.web_fb(),115200)));run(800);
+S.forEach(([n,st,p,e,w],i)=>{u.ex.web_give(st,p,e,w);run(200);shot(String(i).padStart(2,'0')+'_'+n)});u.ex.web_give(17,0,0,7);run(12500);shot('90_airlook_late');u.ex.web_give(0,0,0,7);run(200);
+const px=()=>Buffer.from(new Uint8Array(u.ex.memory.buffer,u.ex.web_fb(),240*48*2)).toString('base64');const game=px();
+a.queue([[10,0,'b',b.HOME,600]]);run(900);const tap=px()===game;a.queue([[10,0,'b',b.HOME,1700]]);run(2000);const held=px()!==game;a.queue([[10,0,'b',b.PLAY,60]]);run(400);shot('98_page');a.queue([[10,0,'b',b.HOME,60]]);run(500);const out=px()===game;
+console.log('a short HOME does nothing:',tap,' held it opens:',held,' HOME goes back:',out);process.exit(tap&&held&&out?0:1)})();

@@ -1,0 +1,6 @@
+// node cross.js <engine.js> <app.wasm> <dir>: A holds one key; the shot leaves by the top of A and comes in at the top of B
+const {Fm1Air,FM1_B:b}=require(process.argv[2]),fs=require('fs'),dir=process.argv[4];
+(async()=>{const a=new Fm1Air();await a.load(fs.readFileSync(process.argv[3]),2,()=>a.now+5,'synwav');const L=new Float32Array(32),R=new Float32Array(32),to=ms=>{while(a.now<ms)a.render(L,R,32)},st=(u,n)=>a.u[u].ex.web_st(n);
+const s=n=>a.u.forEach((x,k)=>fs.writeFileSync(`${dir}/c_${n}_${k}.raw`,Buffer.from(new Uint8Array(x.ex.memory.buffer,x.ex.web_fb(),115200))));
+to(4500);console.log('linked',st(0,0),st(1,0),'colour',st(0,16),st(1,16),'material',st(0,2),st(1,2));s('pick');a.queue([[0,0,'b',b.PLAY,80],[0,1,'b',b.PLAY,80]]);while(st(0,1)!==2||st(1,1)!==2)to(a.now+5);to(a.now+300);
+const t=a.now,was=st(1,10);a.queue([[0,0,'k',5,4000]]);to(t+700);s('1');console.log('0.7s in B',st(1,10));while(st(1,10)===0&&a.now<t+4000)to(a.now+1);console.log('into B after',(a.now-t).toFixed(0),'ms; in A',st(0,10));to(t+1500);s('2');to(t+2600);s('3');while(st(1,4)===6&&a.now<t+9000)to(a.now+1);console.log('B hit after',(a.now-t).toFixed(0),'cells',st(1,4),'A sees',st(0,15).toString(2),'B has',(63&~0).toString(2));to(a.now+200);s('4');console.log('A sees',st(0,15).toString(2).padStart(6,'0'));})();

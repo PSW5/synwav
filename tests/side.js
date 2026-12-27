@@ -1,0 +1,2 @@
+const {Fm1Air}=require(process.argv[2]),fs=require('fs');(async()=>{for(let t=0;t<3;t++){const a=new Fm1Air();await a.load(fs.readFileSync(process.argv[3]),3,()=>a.now+5+t*777,'synwav');a.input({type:'setup'});const L=new Float32Array(128),R=new Float32Array(128);while(a.now<9000)a.render(L,R,128);
+console.log([0,1,2].map(u=>'ABC'[u]+' me '+a.u[u].ex.web_st(17)+' L '+a.u[u].ex.web_st(21)+' R '+a.u[u].ex.web_st(22)+' n'+a.u[u].ex.web_st(19)).join(' | '))}})()

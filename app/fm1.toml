@@ -1,0 +1,27 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# SYNWAV's build settings (fm1-base tools/build.py)
+name = "SYNWAV"
+id_prefix = "FM-1_6837"        # package identity; no other firmware on The Firmware Hub used it on 2026-12-27
+usb_manufacturer = "SYNWAV"
+usb_product = "SYNWAV FM-1"
+ble = true                     # the radio is started by the own Bluetooth stack
+ble_stack = "own"
+wifi = true
+wifi_stack = "own"
+wifi_jank = true               # FM-1 to FM-1 with no router (open frames: no password)
+link = true                    # (the way into the group's address in MODE JANK)
+usb_host = true                # (give.c: this firmware to another FM-1; every start is a device)
+licence = "GPL-3.0-only"
+ram_code_allow = ["mt_run"]    # the one jump through a register in it is its own switch (its table points back into it)
+usb_audio_in = false
+usb_audio_out = false
+words = "words.tsv"
+author = "Ping-Sheng Wu"
+tagline = "A duel for two or three FM-1s with one sky"
+description = "A duel for two FM-1s laid top to top, or three in a Y, linked by direct Wi-Fi with no router. The 27 keys are 27 columns of sky. Press one and a shot climbs; let go and it bursts and eats what it touches; hold on and it crosses over and falls on another player. Pick a sine, triangle, saw or square wave and shape its ADSR envelope with four knobs; both are drawn on the screen as you play. With one FM-1, you play against one machine or two. Beta: matches with two and with three real units have been played."
+tags = ["game", "generative", "experimental"]
+repo = "https://github.com/PSW5/synwav"
+site = "https://pingshengwu.com/synwav/"
+install = "https://pingshengwu.com/synwav/install.html"
+screenshot = "docs/card.png"
+credits = "Built on fm1-base by Charles Vestal, the Wi-Fi stack and Ableton Link port by Henri David, and felucca-bsp by Leo Kuroshita; parts of the sound engine are adapted from Surge XT."

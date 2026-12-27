@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use SYNWAV or its link protocol, please cite it as below."
+type: software
+title: "SYNWAV: a duel for two or three FM-1s with one sky"
+abstract: "Firmware for two or three M-VAVE FM-1s that share one continuous space over direct Wi-Fi, with a small state-and-events protocol that needs no retransmission."
+authors:
+  - family-names: "Wu"
+    given-names: "Ping-Sheng"
+    website: "https://pingshengwu.com"
+version: "0.23"
+license: "GPL-3.0-only"
+repository-code: "https://github.com/PSW5/synwav"
+url: "https://pingshengwu.com/synwav/"
+keywords:
+  - "networked musical instruments"
+  - "embedded audio"
+  - "peer-to-peer Wi-Fi"
+  - "FM-1"
