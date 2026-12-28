@@ -4,7 +4,9 @@
 
 ![The SYNWAV start screen with the triangle wave selected](docs/card.png)
 
-SYNWAV is game firmware for the M-VAVE FM-1. Two or three units connect directly over their built-in Wi-Fi without a router, and a signal sent from one unit appears on the screen of another. The units can be placed any way you like. With their top edges facing each other, you can see the signal travel across both screens. With one FM-1, you can play against the computer.
+SYNWAV is a multiplayer game built around connected battles, integrating fundamental synthesiser concepts such as waveforms, ADSR envelopes and FM synthesis algorithms into its gameplay, combining interactive competition with real-time audiovisual feedback and educational elements. The firmware can be installed directly via a smartphone and supports peer-to-peer installation and updates between devices, without the need for a computer. Developed as an experiment in AI-assisted development, this project explores the potential of electronic musical instruments in gaming, education and open-source community collaboration.
+
+It runs on the M-VAVE FM-1. Two or three units connect directly over their built-in Wi-Fi without a router, and a signal sent from one unit appears on the screen of another. The units can be placed any way you like. With their top edges facing each other, you can see the signal travel across both screens. With one FM-1, you can play against the computer.
 
 Made by artist [Ping-Sheng Wu](https://pingshengwu.com).
 
