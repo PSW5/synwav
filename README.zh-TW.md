@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-![SYNWAV 對戰畫面](docs/card.png)
+![SYNWAV 開始畫面，選了三角波](docs/card.png)
 
 SYNWAV 是 M-VAVE FM-1 的對戰韌體。兩台或三台 FM-1 透過內建的 Wi-Fi 直接連線，不需要路由器，從一台送出的訊號會出現在另一台的螢幕上。擺放方式沒有限制，頂端相對時，可以看到訊號貫穿兩個螢幕。只有一台也能跟電腦對戰。
 

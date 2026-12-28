@@ -1,5 +1,5 @@
 {
-  "what": "A game for two or three FM-1s, linked directly over Wi-Fi. Hold a key and an energy ball climbs your screen and lands on the other player's; let go and it bursts. The waveform and ADSR you set shape its sound and trail. With one FM-1, you play against the computer.",
+  "what": "What would you do if you could sync two FM-1s? A game: hold a key to send an energy ball to the other screen, or let go to burst it and catch theirs. Morph sine, triangle, saw and square, shape the ADSR, add FM: you hear and see it all. Two or three units over direct Wi-Fi, or one against the CPU.",
   "author": "Ping-Sheng Wu",
   "kinds": [
     "other"

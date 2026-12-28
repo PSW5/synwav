@@ -2,7 +2,7 @@
 
 [中文](README.zh-TW.md)
 
-![SYNWAV during a match](docs/card.png)
+![The SYNWAV start screen with the triangle wave selected](docs/card.png)
 
 SYNWAV is game firmware for the M-VAVE FM-1. Two or three units connect directly over their built-in Wi-Fi without a router, and a signal sent from one unit appears on the screen of another. The units can be placed any way you like. With their top edges facing each other, you can see the signal travel across both screens. With one FM-1, you can play against the computer.
 
